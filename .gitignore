@@ -1,0 +1,28 @@
+# data & weights
+data/
+CMaps/
+train_FD*.txt
+test_FD*.txt
+RUL_FD*.txt
+outputs/
+outputs_v2/
+*.pt
+*.pth
+*.ckpt
+
+# python / jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# local logs
+*.log
